@@ -1,0 +1,57 @@
+/* Shared by the package dialogs and the standalone reservation page. */
+#mv-inquiry {
+  --ink: #283931;
+  --accent: #826842;
+  color: var(--ink);
+  background: #faf9f5;
+  width: min(920px, 94vw);
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  text-align: left;
+  box-shadow: 0 20px 90px #0002;
+  font: 14px/1.6 system-ui, sans-serif;
+  letter-spacing: 0;
+  overflow: auto;
+}
+dialog#mv-inquiry {position:fixed; inset:0; margin:auto; max-height:92vh; max-height:92dvh}
+dialog#mv-inquiry::backdrop {background:#151913a6; backdrop-filter:blur(5px)}
+body:has(dialog#mv-inquiry[open]) {overflow:hidden}
+#mv-booking-page {padding:clamp(16px,4vh,48px) 0 64px}
+body[data-page="date-inquiry"] .hero-float-cta {display:none}
+section#mv-inquiry {margin:auto; box-shadow:0 12px 64px #30261513}
+#mv-inquiry * {box-sizing:border-box}
+#mv-inquiry .mv-spread {display:grid;grid-template-columns:39% 61%}
+#mv-inquiry .mv-photo {position:relative;background:#ddd9cd;overflow:hidden}
+#mv-inquiry img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#mv-inquiry .mv-paper {min-width:0;padding:36px 38px 30px}
+#mv-inquiry h2 {font:normal clamp(26px,3vw,34px)/1.2 Georgia,'Songti SC',serif;margin:9px 0;color:inherit;letter-spacing:0;text-transform:none}
+#mv-inquiry small {font:11px system-ui;letter-spacing:2px;color:var(--accent)}
+#mv-inquiry p {font:14px/1.6 system-ui;margin:10px 0 14px;color:#57564f}
+#mv-inquiry .mv-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#mv-inquiry label {display:block;font:13px/1.5 system-ui;margin:0 0 13px;min-width:0}
+#mv-inquiry :is(input,textarea,select) {display:block;width:100%;min-width:0;max-width:100%;background:#fff;border:1px solid #d8d4ca;color:#222;font:16px system-ui;padding:9px 10px;margin-top:5px;border-radius:4px}
+#mv-inquiry input,#mv-inquiry select {height:44px}
+#mv-inquiry select {appearance:auto}
+#mv-inquiry textarea {resize:vertical}
+#mv-inquiry :focus-visible {outline:2px solid #997544;outline-offset:2px}
+#mv-inquiry button {cursor:pointer;background:var(--ink);color:#fff;padding:15px;width:100%;border:0;border-radius:4px;font:15px system-ui;letter-spacing:.4px}
+#mv-inquiry button:hover {background:#365547}
+#mv-inquiry .mv-close {position:absolute;top:8px;right:8px;width:36px;height:36px;padding:0;border-radius:50%;font:24px Georgia;background:#faf9f5;color:#333;z-index:1}
+#mv-inquiry .mv-foot {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:13px}
+#mv-inquiry a {color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+#mv-inquiry .mv-note {font-size:13px;margin:0 0 12px;color:#625335}
+@media(max-width:740px){
+  #mv-inquiry .mv-spread {display:block}
+  #mv-inquiry .mv-photo {height:clamp(100px,18vh,158px)}
+  #mv-inquiry .mv-paper {padding:22px}
+  #mv-inquiry h2 {font-size:25px}
+}
+@media(max-width:510px){#mv-inquiry .mv-pair{display:block}}
+
+@media(min-width:741px) and (max-height:820px){
+  #mv-inquiry .mv-paper {padding:22px 32px}
+  #mv-inquiry label {margin-bottom:9px}
+  #mv-inquiry p {margin:6px 0 10px}
+  #mv-inquiry .mv-foot {margin-top:10px}
+}
