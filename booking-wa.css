@@ -55,3 +55,5 @@ section#mv-inquiry {margin:auto; box-shadow:0 12px 64px #30261513}
   #mv-inquiry p {margin:6px 0 10px}
   #mv-inquiry .mv-foot {margin-top:10px}
 }
+
+#mv-inquiry .mv-estimate {padding:9px 12px;margin:0 0 13px;background:#efede5;color:#423b2c;border-inline-start:2px solid var(--accent);font-size:13px;font-variant-numeric:tabular-nums}

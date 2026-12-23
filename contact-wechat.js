@@ -53,3 +53,25 @@
     });
   });
 })();
+
+(function () {
+  const form = document.getElementById('contact-inquiry');
+  if (!form) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    const fields = form.elements;
+    const message = [
+      'Mashiro Visuals · '+fields.service.selectedOptions[0].textContent.trim(),
+      'Name: '+fields.name.value.trim(),
+      'Email: '+fields.email.value.trim(),
+      fields.date.value.trim(),
+      fields.message.value.trim()
+    ].filter(Boolean).join('\n');
+    const link = document.createElement('a');
+    link.href = 'https://wa.me/819083038369?text='+encodeURIComponent(message);
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.click();
+  });
+  form.hidden = false;
+})();
